@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ototococo.github.io/study_notes/sitemap.xml
